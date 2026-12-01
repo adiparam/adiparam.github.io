@@ -35,7 +35,7 @@ const About: React.FC = () => {
                 <p>
                   As a tech lead for a team working on large scale data processing infrastructure, 
                   I designed and built large scale distributed data processing systems that are the foundation of 
-                  Google's multi-billion dollar business including YouTube and Display Ads. I worked with teams across Google to 
+                  Google&apos;s multi-billion dollar business including YouTube and Display Ads. I worked with teams across Google to 
                   build new storage systems that support OLAP data warehouses with 100s of Terabytes of data as well as real-time 
                   distributed event processing infrastructure that supports 100s of billions of events per day. 
                 </p>
@@ -67,12 +67,12 @@ const About: React.FC = () => {
                   techniques were used. But recently image-based modeling and rendering has been gaining a lot of 
                   popularity among researchers. <br/><br/>
                   Acquisition of data is an integral process in image-based modeling. Existing approaches in acquiring 
-                  realistic models are often limited by speed, cost, portability, and the objects' size, shape, and surface
+                  realistic models are often limited by speed, cost, portability, and the objects&apos; size, shape, and surface
                   properties. In this thesis, we propose a novel interactive technique to address these constraints by 
                   tracking a stereo camera. Our algorithm captures a real-world object into voxels, and applies multiple 
                   statistical filtering techniqueson the resulting voxel grid in order to reduce noise that is inherent in 
                   all stereo techniques.<br/><br/>
-                  Resulting meshes from various models demonstrate that our algorithm is independent of object's size and 
+                  Resulting meshes from various models demonstrate that our algorithm is independent of object&apos;s size and 
                   shape,and works well with varying textures and surface materials.
                 </p>
               </div>
