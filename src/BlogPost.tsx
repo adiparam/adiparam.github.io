@@ -75,7 +75,8 @@ const BlogPost: React.FC = () => {
       <p className="blog-date">{formatDate(post.date)}</p>
       <ReactMarkdown
         components={{
-          code({className, children, ...props}: any) {
+          code({className, children, ref: _ref, style, ...props}) {
+            void _ref;
             const match = /language-(\w+)/.exec(className || '');
             const language = match ? match[1] : '';
             
@@ -83,10 +84,10 @@ const BlogPost: React.FC = () => {
             if (className) {
               return (
                 <SyntaxHighlighter
+                  {...props}
                   style={vscDarkPlus}
                   language={language}
                   PreTag="div"
-                  {...props}
                 >
                   {String(children).replace(/\n$/, '')}
                 </SyntaxHighlighter>
@@ -95,7 +96,7 @@ const BlogPost: React.FC = () => {
             
             // For inline code
             return (
-              <code className={className} {...props}>
+              <code className={className} style={style} {...props}>
                 {children}
               </code>
             );
