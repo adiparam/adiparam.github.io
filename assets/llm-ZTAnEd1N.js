@@ -1,4 +1,4 @@
-const e=`---
+var e=`---
 title: "Vibe Coding"
 date: "2025-07-31T00:00:00-05:00"
 summary: "A short post about the concept of 'vibe coding'."
